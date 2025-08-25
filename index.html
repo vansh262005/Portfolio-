@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vansh Sharma - Frontend Developer & ML Enthusiast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <span class="brand-text">VS</span>
+                </div>
+               <div class="nav-links" id="navLinks">
+                    <a href="#hero" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#experience" class="nav-link">Experience</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#education" class="nav-link">Education</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <span class="theme-icon">🌙</span>
+                    </button>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                        <span class="hamburger"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+            </div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="typewriter" id="typewriter">Vansh Sharma</span>
+                </h1>
+                <p class="hero-subtitle">Frontend Developer & Machine Learning Enthusiast</p>
+                <p class="hero-description">Building scalable web applications and intelligent ML solutions with a passion for innovative technology</p>
+                <div class="hero-cta">
+                    <button class="btn btn--primary hero-btn" onclick="scrollToSection('contact')">Get In Touch</button>
+                    <button class="btn btn--outline hero-btn" onclick="scrollToSection('projects')">View Projects</button>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/vanshsharma2163" target="_blank" class="social-link">
+                        <span class="social-icon">GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com/in/vanshsharma2163" target="_blank" class="social-link">
+                        <span class="social-icon">LinkedIn</span>
+                    </a>
+                    <a href="mailto:vanshsharma2163@gmail.com" class="social-link">
+                        <span class="social-icon">Email</span>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator" onclick="scrollToSection('about')">
+                <div class="scroll-arrow"></div>
+                <span class="scroll-text">Scroll Down</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-summary">Computer Science undergraduate skilled in building scalable web applications, machine learning models, and data-driven dashboards. Achieved 92% accuracy in CNN models, reduced load times by 30%, and improved ROI through analytics dashboards.</p>
+                </div>
+                <div class="skills-section">
+                    <h3 class="skills-title">Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h4 class="skill-category-title">Languages</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Java</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">SQL</span>
+                                <span class="skill-tag">HTML5</span>
+                                <span class="skill-tag">CSS3</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4 class="skill-category-title">Frameworks</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">React.js</span>
+                                <span class="skill-tag">TensorFlow</span>
+                                <span class="skill-tag">OpenCV</span>
+                                <span class="skill-tag">Bootstrap</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4 class="skill-category-title">Tools</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">Power BI</span>
+                                <span class="skill-tag">Tableau</span>
+                                <span class="skill-tag">GitHub Actions</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4 class="skill-category-title">Concepts</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Machine Learning</span>
+                                <span class="skill-tag">Data Processing</span>
+                                <span class="skill-tag">REST APIs</span>
+                                <span class="skill-tag">Agile & Scrum</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="experience-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <h3 class="experience-title">Frontend Developer Intern</h3>
+                                <span class="experience-company">Prodigy InfoTech</span>
+                                <span class="experience-duration">Sep 2024 – Oct 2024</span>
+                                <span class="experience-location">Remote</span>
+                            </div>
+                            <div class="experience-achievements">
+                                <ul class="achievement-list">
+                                    <li>Designed responsive UIs supporting 12+ screen sizes, increasing mobile retention by 30%</li>
+                                    <li>Built 8+ reusable React components, reducing front-end redundancy by 40%</li>
+                                    <li>Improved load performance by 1.3 seconds (30%) using Webpack optimizations</li>
+                                    <li>Collaborated with 3 backend engineers to resolve 10+ REST API issues</li>
+                                    <li>Participated in Agile ceremonies; completed all assigned features on time</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="Machine Learning">Machine Learning</button>
+                <button class="filter-btn" data-filter="Web Development">Web Development</button>
+                <button class="filter-btn" data-filter="Data Analytics">Data Analytics</button>
+            </div>
+            <div class="projects-grid" id="projectsGrid">
+                <div class="project-card" data-category="Machine Learning">
+                    <div class="project-content">
+                        <h3 class="project-title">Image Recognition Model</h3>
+                        <p class="project-year">2023</p>
+                        <p class="project-description">Built a CNN model trained on 2,000+ images; achieved 92% accuracy and 25% faster inference with pruning. Deployed the model via Docker to multiple platforms for reproducibility and scaling.</p>
+                        <div class="project-highlights">
+                            <span class="highlight-tag">92% accuracy</span>
+                            <span class="highlight-tag">25% faster inference</span>
+                            <span class="highlight-tag">Docker deployment</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="Web Development">
+                    <div class="project-content">
+                        <h3 class="project-title">Sign Language Translator</h3>
+                        <p class="project-year">2023</p>
+                        <p class="project-description">Implemented real-time gesture recognition for 1,500+ signs with latency under 200 ms and 88% precision. Ensured accessibility by testing with 5 users and applying WCAG 2.1 standards.</p>
+                        <div class="project-highlights">
+                            <span class="highlight-tag">1,500+ signs</span>
+                            <span class="highlight-tag">200ms latency</span>
+                            <span class="highlight-tag">88% precision</span>
+                            <span class="highlight-tag">WCAG 2.1 compliant</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Flask</span>
+                            <span class="tech-tag">MediaPipe</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="Data Analytics">
+                    <div class="project-content">
+                        <h3 class="project-title">Sales Analytics Dashboard</h3>
+                        <p class="project-year">2024</p>
+                        <p class="project-description">Processed 5,000+ entries via Python ETL; visualized 12 KPIs across 3 departments using Power BI. Identified 3 cost inefficiencies; dashboards supported a 15% increase in ROI.</p>
+                        <div class="project-highlights">
+                            <span class="highlight-tag">5,000+ data entries</span>
+                            <span class="highlight-tag">12 KPIs</span>
+                            <span class="highlight-tag">15% ROI increase</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Power BI</span>
+                            <span class="tech-tag">Tableau</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card" data-category="Web Development">
+                    <div class="project-content">
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-year">2023</p>
+                        <p class="project-description">Designed and developed a personal portfolio website showcasing resume, projects, and contact information. Implemented responsive design with TailwindCSS to ensure cross-device compatibility and mobile accessibility.</p>
+                        <div class="project-highlights">
+                            <span class="highlight-tag">Responsive design</span>
+                            <span class="highlight-tag">Performance optimized</span>
+                            <span class="highlight-tag">Cross-device compatible</span>
+                        </div>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TailwindCSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/vansh262005/Portfolio-" target="_blank" class="btn btn--sm btn--outline">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon">🎓</div>
+                    <h3 class="education-degree">B.Tech, Computer Science & Engineering</h3>
+                    <p class="education-institution">Noida Institute of Engineering and Technology, Greater Noida</p>
+                    <p class="education-duration">Aug 2022 – May 2026</p>
+                    <div class="education-score">
+                        <span class="score-label">CGPA:</span>
+                        <span class="score-value">7.67/10</span>
+                    </div>
+                </div>
+                
+                <div class="education-card">
+                    <div class="education-icon">📚</div>
+                    <h3 class="education-degree">Intermediate (CBSE)</h3>
+                    <p class="education-institution">Delhi City School, Bulandshahr</p>
+                    <p class="education-duration">May 2021 – Mar 2022</p>
+                    <div class="education-score">
+                        <span class="score-label">Score:</span>
+                        <span class="score-value">94.5%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card" onclick="copyToClipboard('vanshsharma2163@gmail.com', this)">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4 class="contact-label">Email</h4>
+                            <p class="contact-value">vanshsharma2163@gmail.com</p>
+                        </div>
+                        <div class="copy-indicator">Click to copy</div>
+                    </div>
+                    
+                    <div class="contact-card" onclick="copyToClipboard('+91-75990-96779', this)">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h4 class="contact-label">Phone</h4>
+                            <p class="contact-value">+91-75990-96779</p>
+                        </div>
+                        <div class="copy-indicator">Click to copy</div>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4 class="contact-label">Location</h4>
+                            <p class="contact-value">Bulandshahr, Uttar Pradesh</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <h3 class="form-title">Send a Message</h3>
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" id="name" name="name" class="form-control" required>
+                        <div class="form-error" id="nameError"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                        <div class="form-error" id="emailError"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-control" required>
+                        <div class="form-error" id="subjectError"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                        <div class="form-error" id="messageError"></div>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Vansh Sharma. Built with passion and modern web technologies.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/vanshsharma2163" target="_blank" class="footer-link">GitHub</a>
+                    <a href="https://linkedin.com/in/vanshsharma2163" target="_blank" class="footer-link">LinkedIn</a>
+                    <a href="mailto:vanshsharma2163@gmail.com" class="footer-link">Email</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
